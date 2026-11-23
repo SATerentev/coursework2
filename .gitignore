@@ -1,0 +1,13 @@
+.env
+
+# Временные файлы Word
+~$*.docx
+~$*.doc
+~WR*.tmp
+
+# Настройки VS Code
+.vscode/
+
+# Служебные файлы ОС
+Thumbs.db
+.DS_Store
